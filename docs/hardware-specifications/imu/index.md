@@ -2,7 +2,7 @@
 description: 100Hz 六轴惯性测量单元技术参数、UART 通讯协议与硬件时间同步说明。
 ---
 
-# AX-IN42688-U IMU 产品规格书
+# AX-INS45686-U IMU 产品规格书
 
 <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-start', gap: '2rem' }}>
 
@@ -23,7 +23,6 @@ description: 100Hz 六轴惯性测量单元技术参数、UART 通讯协议与�
 
 ## 产品型号
 
-- **AX-INS42688-U**：采用 ICM-42688-P 传感器。
 - **AX-INS45686-U**：采用 ICM-45686 传感器。
 
 </div>
