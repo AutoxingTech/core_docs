@@ -1,86 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img" aria-labelledby="title description">
-  <title id="title">Four-position connector pinout</title>
-  <desc id="description">Colored flat front view based on the supplied photograph, with green textured plastic, orange release tabs and black, blue, yellow and red ferrule sleeves. Surface grain and straightened wires are illustrative, not a photographic reproduction. From left to right: GND, TX, RX, VCC. Pin assignments are supplied by the user, not inferred from wire colors.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1132" height="1056" viewBox="0 84 1132 1056" role="img" aria-labelledby="title description">
+  <title id="title">IMU UART connector pinout</title>
+  <desc id="description">Angled view of the mating face of the black connector, with the latch on top. Left column: RX above TX. Right column: 5V above GND.</desc>
   <defs>
-    <linearGradient id="plastic" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0" stop-color="#477744"/>
-      <stop offset="0.16" stop-color="#82b86b"/>
-      <stop offset="0.65" stop-color="#649c54"/>
-      <stop offset="1" stop-color="#93c67b"/>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#545960"/>
+      <stop offset="1" stop-color="#30343a"/>
     </linearGradient>
-    <linearGradient id="groove" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0" stop-color="#97c47e"/>
-      <stop offset="0.22" stop-color="#477d42"/>
-      <stop offset="0.7" stop-color="#558e48"/>
-      <stop offset="1" stop-color="#a0cc85"/>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#373c43"/>
+      <stop offset="1" stop-color="#22252a"/>
     </linearGradient>
-    <linearGradient id="orange" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0" stop-color="#f5b249"/>
-      <stop offset="1" stop-color="#d77820"/>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#4a5058"/>
+      <stop offset="1" stop-color="#353a40"/>
     </linearGradient>
-    <linearGradient id="sleeve" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0" stop-color="#000" stop-opacity="0.38"/>
-      <stop offset="0.35" stop-color="#fff" stop-opacity="0.22"/>
-      <stop offset="0.65" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#000" stop-opacity="0.3"/>
-    </linearGradient>
-    <pattern id="grain" width="9" height="11" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="3" r="0.65" fill="#fff" opacity="0.19"/>
-      <circle cx="7" cy="8" r="0.7" fill="#183b1a" opacity="0.16"/>
-      <path d="M5 1 l1 1 M1 8 l1 1" stroke="#fff" stroke-width="0.5" opacity="0.15"/>
-    </pattern>
-    <path id="sleeve-shape" d="M-19 542 V610 L-15 624 H15 L19 610 V542 Z"/>
-    <path id="wire-shape" d="M-9 624 V770 Q0 779 9 770 V624 Z"/>
-    <style>
-      .housing { fill: url(#plastic); stroke: #3e6d36; }
-      .recess { fill: url(#groove); stroke: #48743b; }
-      .hole { fill: #203c27; stroke: #a0c788; }
-    </style>
+    <path id="side-hook" d="M0 120 V17 Q0 3 14 3 H59 Q74 3 74 16 V30 H39 Q34 30 34 35 V120 Z"/>
   </defs>
-  <rect width="800" height="900" fill="white"/>
-  <g stroke="#3e6d36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="url(#plastic)">
-    <path d="M218 218 V105 Q218 100 224 100 H576 Q582 100 582 105 V218"/>
-    <path d="M226 218 V112 H574 V218"/>
-    <path d="M237 112 V169 H263 V112 M337 112 V169 H363 V112 M437 112 V169 H463 V112 M537 112 V169 H563 V112"/>
-    <path d="M242 112 V160 H258 V112 M342 112 V160 H358 V112 M442 112 V160 H458 V112 M542 112 V160 H558 V112" stroke-width="1.6"/>
-    <path d="M205 215 H595 V481 L586 499 H214 L205 481 Z"/>
-    <path d="M216 226 H584 V477 H216 Z" stroke-width="1.6"/>
-    <rect class="hole" x="234" y="251" width="32" height="30" rx="4"/>
-    <rect class="hole" x="334" y="251" width="32" height="30" rx="4"/>
-    <rect class="hole" x="434" y="251" width="32" height="30" rx="4"/>
-    <rect class="hole" x="534" y="251" width="32" height="30" rx="4"/>
-    <path class="recess" d="M223 464 V317 L234 308 H266 L277 317 V464 Z"/>
-    <path class="recess" d="M323 464 V317 L334 308 H366 L377 317 V464 Z"/>
-    <path class="recess" d="M423 464 V317 L434 308 H466 L477 317 V464 Z"/>
-    <path class="recess" d="M523 464 V317 L534 308 H566 L577 317 V464 Z"/>
-    <path d="M234 322 V453 M266 322 V453 M334 322 V453 M366 322 V453 M434 322 V453 M466 322 V453 M534 322 V453 M566 322 V453" stroke-width="1.5"/>
-    <path d="M214 499 V542 H586 V499 M214 507 H586"/>
-    <path fill="url(#orange)" stroke="#976528" d="M227 507 V532 H273 V507 Z M327 507 V532 H373 V507 Z M427 507 V532 H473 V507 Z M527 507 V532 H573 V507 Z"/>
-    <path fill="url(#grain)" stroke="none" d="M218 100 H582 V215 H595 V481 L586 499 H214 L205 481 V215 H218 Z"/>
+  <rect y="84" width="1132" height="1056" fill="#fff"/>
+
+  <g stroke="#191d22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Both side hooks share a front profile, reflected about the latch center. -->
+    <path d="M357 148 L489 183 Q498 185 497 199 V282 Q497 292 487 297 L468 310 V336 L398 350 L372 261 Z" fill="url(#side)"/>
+    <path d="M357 148 L489 183 Q494 184 497 191 L423 234 Q423 224 438 218 L368 198 Z" fill="url(#top)"/>
+    <g transform="matrix(1 -.57 0 1 185 354)">
+      <use href="#side-hook" transform="translate(312 0) scale(-1 1)" fill="#33383e"/>
+    </g>
+
+    <!-- Side wall and rear flange. -->
+    <path d="M93 909 L215 917 L202 941 L155 967 Q149 979 135 978 L103 969 Q95 967 93 951 Z" fill="#272b30"/>
+    <path d="M151 357 L693 524 L737 619 L741 1094 Q739 1116 716 1110 L171 933 L143 870 Z" fill="url(#side)"/>
+    <path d="M169 765 Q321 821 500 875 L707 938 Q724 943 737 934 V1094 Q737 1116 716 1110 L171 933 Z" fill="#2e3238"/>
+    <path d="M169 766 Q321 821 500 875 L707 938 Q724 943 737 934" fill="none" stroke="#474c54" stroke-width="2.5"/>
+
+    <!-- Top cover and the bevel leading into the mating face. -->
+    <path d="M191 358 L375 288 L871 431 L888 454 L927 485 L926 508 L737 637 Q722 637 705 619 L660 575 L194 419 Z" fill="url(#top)"/>
+    <path d="M660 575 L871 431 Q883 433 884 454 L676 595 Z" fill="#252a30"/>
+    <path d="M676 595 L884 454 L927 485 Q942 494 936 508 L737 637 Q719 636 705 619 Z" fill="#545c65"/>
+    <path d="M236 399 L546 493 L589 512 L561 513 L223 413 Z" fill="#1e2329"/>
+    <path d="M236 411 L554 511" fill="none" stroke="#606872" stroke-width="2.5"/>
+
+    <!-- The press surface extends behind the slotted tongue. -->
+    <g id="center-latch">
+      <path d="M129 207 Q129 185 147 173 L244 118 Q253 112 266 116 L349 135 Q367 139 376 154 L390 227 L400 326 L389 332 L278 389 L188 349 L133 292 Z" fill="#272c32"/>
+      <path d="M147 173 L244 118 Q253 112 266 116 L349 135 L263 187 Q253 193 245 198 L143 181 Z" fill="url(#top)"/>
+      <g transform="matrix(1 -.57 .12 1 170 337)">
+        <rect x="125" y="-3" width="62" height="79" fill="#1c2025" stroke="none"/>
+        <path d="M92 116 V-72 Q92 -87 107 -87 H205 Q220 -87 220 -72 V116 Z M125 -3 H187 V76 H125 Z" fill="url(#side)" fill-rule="evenodd"/>
+        <path d="M93 -70 Q92 -86 107 -86 H205 Q216 -86 219 -76 H108 Q99 -76 93 -70 Z" fill="#4c525a" stroke="none"/>
+        <path d="M127 71 H185 V76 H127 Z" fill="#424953" stroke="none"/>
+      </g>
+    </g>
+    <!-- Latch ramp. -->
+    <path d="M399 346 Q422 320 454 312 Q467 309 491 323 L588 399 L535 430 L403 402 Z" fill="#282d33"/>
+    <path d="M399 346 Q422 320 454 312 Q467 309 491 323 L588 399 L535 430 Q498 397 453 367 Q426 349 399 346 Z" fill="url(#top)"/>
+
+    <path d="M46 326 Q46 311 61 302 L107 276 Q116 271 125 274 L247 316 Q259 320 259 328 L185 371 L192 928 L151 960 L75 937 Q62 932 62 916 Z" fill="url(#side)"/>
+    <path d="M46 326 Q46 311 61 302 L107 276 Q116 271 125 274 L247 316 Q259 320 259 328 L185 371 Z" fill="url(#top)"/>
+    <g transform="matrix(1 -.57 0 1 185 354)">
+      <use href="#side-hook" fill="#41474e"/>
+    </g>
+
+    <!-- Draw the two columns and their recesses in mating-face coordinates. -->
+    <g transform="matrix(1 -.72 0 1 737 615)">
+      <path d="M0 28 Q0 16 13 15 L189 17 Q199 17 199 29 V461 Q199 473 188 475 L12 492 Q0 493 0 480 Z" fill="url(#face)"/>
+      <path d="M11 33 L187 34 V456 L12 474 Z" fill="none" stroke="#575f68" stroke-width="2.5"/>
+      <path d="M104 65 V443" fill="none" stroke="#535a62" stroke-width="2"/>
+
+      <g fill="#15191e" stroke="#686f78" stroke-width="2.5">
+        <rect id="rx-cavity" x="29" y="87" width="54" height="94" rx="2"/>
+        <rect id="tx-cavity" x="29" y="278" width="54" height="94" rx="2"/>
+        <rect id="5v-cavity" x="124" y="87" width="54" height="94" rx="2"/>
+        <rect id="gnd-cavity" x="124" y="278" width="54" height="94" rx="2"/>
+      </g>
+      <path d="M29 181 L41 168 H76 L83 181 Z M29 372 L41 359 H76 L83 372 Z M124 181 L136 168 H171 L178 181 Z M124 372 L136 359 H171 L178 372 Z" fill="#303740" stroke="none"/>
+      <path d="M29 195 H83 V251 H29 Z M29 386 H83 V442 H29 Z M124 195 H178 V251 H124 Z M124 386 H178 V442 H124 Z" fill="#262b31" stroke="#5f6770" stroke-width="2.5"/>
+      <path d="M29 251 L43 231 H73 L83 251 Z M29 442 L43 422 H73 L83 442 Z M124 251 L138 231 H168 L178 251 Z M124 442 L138 422 H168 L178 442 Z" fill="#64707c" stroke="none"/>
+    </g>
   </g>
-  <g stroke-width="2" stroke-linejoin="round">
-    <g transform="translate(250 0)" stroke="#242728">
-      <path d="M-9 624 V770 Q0 779 9 770 V624 Z" fill="#353637"/>
-      <path d="M-19 542 V610 L-15 624 H15 L19 610 V542 Z" fill="#252a2b"/>
-    </g>
-    <g transform="translate(350 0)" stroke="#245772">
-      <path d="M-9 624 V770 Q0 779 9 770 V624 Z" fill="#126a9e"/>
-      <path d="M-19 542 V610 L-15 624 H15 L19 610 V542 Z" fill="#126a9e"/>
-    </g>
-    <g transform="translate(450 0)" stroke="#b4921b">
-      <path d="M-9 624 V770 Q0 779 9 770 V624 Z" fill="#eed62d"/>
-      <path d="M-19 542 V610 L-15 624 H15 L19 610 V542 Z" fill="#edc52d"/>
-    </g>
-    <g transform="translate(550 0)" stroke="#a7352e">
-      <path d="M-9 624 V770 Q0 779 9 770 V624 Z" fill="#df4b38"/>
-      <path d="M-19 542 V610 L-15 624 H15 L19 610 V542 Z" fill="#e64e4e"/>
-    </g>
-    <path d="M232 602 H268 M332 602 H368 M432 602 H468 M532 602 H568" stroke="#fff" stroke-opacity="0.3" fill="none"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M641 709 H793 M641 900 H793 M888 640 H961 M888 831 H961" stroke="#fff" stroke-width="9"/>
+    <path d="M641 709 H793 M641 900 H793 M888 640 H961 M888 831 H961" stroke="#6c7580" stroke-width="3"/>
   </g>
-  <g fill="#202020" font-family="DejaVu Sans, sans-serif" font-size="32" font-weight="bold" text-anchor="middle">
-    <text x="250" y="832">GND</text>
-    <text x="350" y="832">TX</text>
-    <text x="450" y="832">RX</text>
-    <text x="550" y="832">VCC</text>
+  <g fill="#fff" stroke="#6c7580" stroke-width="3">
+    <circle id="rx-marker" cx="793" cy="709" r="8"/>
+    <circle id="tx-marker" cx="793" cy="900" r="8"/>
+    <circle id="5v-marker" cx="888" cy="640" r="8"/>
+    <circle id="gnd-marker" cx="888" cy="831" r="8"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold">
+    <g fill="#fff" text-anchor="end">
+      <text id="rx-label" x="623" y="727">RX</text>
+      <text id="tx-label" x="623" y="918">TX</text>
+    </g>
+    <g fill="#191d22">
+      <text id="5v-label" x="977" y="658">5V</text>
+      <text id="gnd-label" x="977" y="849">GND</text>
+    </g>
   </g>
 </svg>

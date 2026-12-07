@@ -64,7 +64,7 @@ description: 100Hz 六轴惯性测量单元技术参数、UART 通讯协议与�
 
 <div style={{ flex: '1 1 320px', minWidth: 0 }}>
 
-接口针序依次为 **GND、TX、RX、VCC**，TX/RX 方向以 IMU 模块为参照。
+从连接器插合面观察，卡扣朝上时，左上为 **RX**，左下为 **TX**，右上为 **5V**，右下为 **GND**。TX/RX 方向以 IMU 模块为参照。
 
 <!-- prettier-ignore -->
 | 信号 | 方向（相对 IMU 模块） | 功能 |
