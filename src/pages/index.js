@@ -44,7 +44,7 @@ const HARDWARE_PRODUCTS = [
     },
     {
         badge: '高精度姿态传感',
-        model: 'AX-IN42688-U',
+        model: 'AX-INSXXXXX-U',
         title: '工业级六轴 IMU 惯导模块',
         desc: '100Hz 高频输出三轴加速度与三轴角速度，支持硬件级上位机时间同步与 Modbus CRC16 校验。',
         specs: ['100Hz 采样', '时间同步', 'CRC16 校验'],
@@ -237,7 +237,7 @@ function HeroSection() {
                                     </Link>
                                     <Link to="/docs/hardware-specifications/imu/" className={styles.archModule}>
                                         <span className={styles.archModuleTag}>IMU</span>
-                                        <strong>AX-IN42688-U</strong>
+                                        <strong>AX-INSXXXXX-U</strong>
                                         <small>六轴姿态 · 时间戳同步</small>
                                     </Link>
                                     <Link to="/docs/calibration/lidar-calibration/" className={styles.archModule}>
