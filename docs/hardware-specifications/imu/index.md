@@ -255,8 +255,7 @@ SOF(3B)     TYPE  LEN(2B)   [Payload: LEN 字节]   CRC16(2B)
 
 - 请求帧总长 8 字节：`SOF(3) + TYPE(1) + LEN(2) + CRC16(2)`。
 - 应答帧总长 `8 + N` 字节，`N` 为固件标识字符串的字节数。
-- 应答 Payload 格式为 `<APP_NAME>_<VERSION>`：`APP_NAME` 固定为 `AX-INSXXXXX-U`，不区分具体型号；`VERSION` 为版本号。
-  例如 `AX-INSXXXXX-U_1.2.3` 表示版本号 `1.2.3`。
+- 应答 Payload 格式为 `<APP_NAME>_<VERSION>`：例如 `xxxxx_imu_1.2.3`，则 APP_NAME=`xxxxx_imu`，VERSION=`1.2.3`。
 
 ## 使用注意事项
 
