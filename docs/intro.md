@@ -17,7 +17,7 @@ sidebar_position: 1
 - [**BBox V1 导航盒产品说明书**](./hardware-specifications/bbox-v1/index.md) — 导航主控盒子详细规格、接口定义与适配设备说明
 - [**24V 电源控制盒说明书**](./hardware-specifications/power-box/index.md) — 24V 智能电源管理设备的规格、接线端子、软开关与急停回路说明
 - [**48V 电源控制盒说明书**](./hardware-specifications/power-box-48v/index.md) — 48V 大功率电源平台的规格、端子定义与蜂鸣器状态提示码
-- [**AX-IN42688-U 六轴 IMU 产品规格书**](./hardware-specifications/imu/index.md) — 100Hz 高精度惯性测量单元技术参数、UART 协议与硬件时间同步说明
+- [**AX-INSXXXXX-U 六轴 IMU 产品规格书**](./hardware-specifications/imu/index.md) — 100Hz 高精度惯性测量单元技术参数、UART 协议与硬件时间同步说明
 - [**ESP-NOW 门控/通知器产品说明书**](./hardware-specifications/esp-beacon/index.md) — 自动门无线联动控制及到达目标点声光音乐通知模块说明
 - [**CAN IO 控制盒规格书**](./hardware-specifications/can-io-box/index.md) — CAN 总线扩展的数字量输入输出控制盒规格、35 针接口定义与接线说明
 - [**助力推行手柄规格书**](./hardware-specifications/push-handle/index.md) — USB 即插即用的推行手柄，对外接口、指示灯说明与通电检查

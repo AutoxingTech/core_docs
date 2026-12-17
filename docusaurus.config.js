@@ -114,7 +114,7 @@ const config = {
                                 to: '/docs/hardware-specifications/power-box-48v/',
                             },
                             {
-                                label: 'AX-IN42688-U IMU 规格书',
+                                label: 'AX-INSXXXXX-U IMU 规格书',
                                 to: '/docs/hardware-specifications/imu/',
                             },
                             {

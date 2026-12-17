@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-17 imu: Document firmware version query and use model-agnostic title
 - 2026-11-25 docs: Revise 2.15 release notes
 - 2026-11-13 docs: Add 2.14.12 release notes
 - 2026-11-13 docs: Add push handle specification and assembly guide
