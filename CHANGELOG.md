@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-25 imu: Add firmware release history to the product specification
 - 2026-12-17 imu: Document model query command
 - 2026-12-17 imu: Document firmware version query and use model-agnostic title
 - 2026-11-25 docs: Revise 2.15 release notes

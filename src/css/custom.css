@@ -442,6 +442,13 @@ div[class*='generatedIndexPage'] header p {
     border-right: 1px solid var(--ax-card-border);
 }
 
+.markdown .imu-firmware-changelog th:nth-child(2),
+.markdown .imu-firmware-changelog td:nth-child(2) {
+    width: 1%;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
 .markdown table th:last-child,
 .markdown table td:last-child {
     border-right: none;
